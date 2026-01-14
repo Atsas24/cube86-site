@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  color: #111;
+  line-height: 1.6;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.nav-links a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+}
+
+.hero {
+  padding: 6rem 1.5rem;
+  text-align: center;
+  background: #f5f5f5;
+}
+
+.hero h1 {
+  font-size: 2.75rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  margin-bottom: 2rem;
+  color: #444;
+}
+
+.section {
+  padding: 4rem 1.5rem;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+.section h1,
+.section h2 {
+  margin-bottom: 2rem;
+}
+
+.text {
+  max-width: 700px;
+  margin: auto;
+  margin-bottom: 3rem;
+  color: #444;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  padding: 2rem;
+  background: #eee;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: #111;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.contact-box {
+  margin-bottom: 2rem;
+}
+
+footer {
+  padding: 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+}
